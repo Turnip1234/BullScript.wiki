@@ -1,1 +1,1 @@
-Also newlines can be simulated with semicolon (;)
+New features are easily creatable, with CompilerFunctions.py and Dicts.py
