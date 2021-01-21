@@ -1,0 +1,1 @@
+Also newlines can be simulated with semicolon (;)
