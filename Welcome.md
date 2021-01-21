@@ -10,3 +10,4 @@ def/function my_function(arg) {
 }
 ```
 - print to terminal with print "string" or out "string"
+- basic math such as + - * / ^(exponent) and % / mod for modulus
